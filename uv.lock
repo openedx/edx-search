@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 conflicts = [[
     { package = "edx-search", group = "django42" },
@@ -49,7 +49,7 @@ version = "4.15.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "idna" },
-    { name = "typing-extensions", marker = "python_full_version < '3.15' or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a9/d2/f4d173e22df740bc37b1db102b386ba719b66e95b0f0d751f556b387e6d2/anyio-4.15.1.tar.gz", hash = "sha256:9f28306018cbd6d329e64a36d58256edff76dd996fe423bc957326e578b82a94", size = 276966, upload-time = "2026-09-05T10:42:39.44Z" }
 wheels = [
@@ -149,7 +149,7 @@ name = "cffi"
 version = "2.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", marker = "implementation_name != 'PyPy' or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "pycparser", marker = "implementation_name != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
 wheels = [
@@ -591,7 +591,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "sqlparse" },
-    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-10-edx-search-dev') or (sys_platform == 'win32' and extra != 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra != 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d5/d8/43e9d000519adceb189620b6869ff88031e046df91c2e9da72f8f6918399/django-5.2.17.tar.gz", hash = "sha256:9d4d93be539a18ab80d058eb515900e10951e04c537c5a6b394fc49528d3251f", size = 10889740, upload-time = "2026-08-04T15:04:03.173Z" }
 wheels = [
@@ -604,7 +604,7 @@ version = "0.7.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django", version = "4.2.30", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/34/1d/c56588f67130aeef8828e47535e8551337d2ae02f91f1414da61bc5e49fb/django-crum-0.7.9.tar.gz", hash = "sha256:65e9bc0f070a663fafc4d9e357f45fd4e6f01838b20a9e2fb7670f5706754288", size = 5168, upload-time = "2020-11-10T17:15:35.124Z" }
 wheels = [
@@ -617,7 +617,7 @@ version = "5.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django", version = "4.2.30", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/22/e1/6f533da0d4ac89f427dfd9410e39bfc14ae3a23335ecd549d76be4b2a834/django_waffle-5.0.0.tar.gz", hash = "sha256:62f9d00eedf68dafb82657beab56e601bddedc1ea1ccfef91d83df8658708509", size = 37761, upload-time = "2025-06-12T07:38:54.895Z" }
 wheels = [
@@ -653,7 +653,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "django", version = "4.2.30", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
     { name = "django-crum" },
     { name = "django-waffle" },
     { name = "psutil" },
@@ -703,11 +703,11 @@ name = "edx-search"
 source = { editable = "." }
 dependencies = [
     { name = "django", version = "4.2.30", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
     { name = "edx-toggles" },
     { name = "elasticsearch" },
     { name = "event-tracking", version = "4.0.2", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "event-tracking", version = "4.1.3", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "event-tracking", version = "4.1.3", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
     { name = "meilisearch" },
     { name = "typesense" },
 ]
@@ -821,7 +821,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "code-annotations" },
     { name = "django", version = "4.2.30", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
     { name = "django-crum" },
     { name = "django-waffle" },
     { name = "edx-django-utils" },
@@ -833,15 +833,15 @@ wheels = [
 
 [[package]]
 name = "elasticsearch"
-version = "7.13.4"
+version = "7.9.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/06/50/220b2d903eccaf6065b4d2d546c06d216e3c8eabcb8d9cd56af691cb712b/elasticsearch-7.13.4.tar.gz", hash = "sha256:52dda85f76eeb85ec873bf9ffe0ba6849e544e591f66d4048a5e48016de268e0", size = 218961, upload-time = "2021-07-20T17:09:12.967Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/04/b5/701e31909be28a102d7f4f3fa9a0d5a34086fcafc2641607be79030410a1/elasticsearch-7.9.1.tar.gz", hash = "sha256:5e08776fbb30c6e92408c7fa8c37d939210d291475ae2f364f0497975918b6fe", size = 169932, upload-time = "2020-08-20T19:00:16.548Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/82/c3ce164af6f1e4f82e747c50e684b3fd74c418b194c2062e0e30ade933f0/elasticsearch-7.13.4-py2.py3-none-any.whl", hash = "sha256:5920df0ab2630778680376d86bea349dc99860977eec9b6d2bd0860f337313f2", size = 356300, upload-time = "2021-07-20T17:09:09.711Z" },
+    { url = "https://files.pythonhosted.org/packages/e4/b7/f8f03019089671486e2910282c1b6fce26ccc8a513322df72ac8994ab2de/elasticsearch-7.9.1-py2.py3-none-any.whl", hash = "sha256:8c7e2374f53ee1b891ff2804116e0c7fb517585d6d5788ba668686bbc9d82e2d", size = 219158, upload-time = "2020-08-20T19:00:14.534Z" },
 ]
 
 [[package]]
@@ -868,14 +868,14 @@ name = "event-tracking"
 version = "4.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "celery", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "edx-django-utils", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "edx-toggles", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "openedx-events", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "pymongo", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "pytz", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
-    { name = "six", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "celery", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "edx-django-utils", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "edx-toggles", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "openedx-events", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "pymongo", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "pytz", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
+    { name = "six", marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/cb/7a/ae4014aa06e525dfab6c95871f0385a4c02fe584123dd7be5897f7daa9d0/event_tracking-4.1.3.tar.gz", hash = "sha256:07c700158be45174b93d443b7d920f466eab6e34b51f0e839524b061ddc61d4e", size = 139788, upload-time = "2026-09-02T13:03:39.598Z" }
 wheels = [
@@ -1161,7 +1161,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "django", version = "4.2.30", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-django42'" },
-    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "django", version = "5.2.17", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-10-edx-search-dev' or extra != 'group-10-edx-search-django42' or extra == 'group-10-edx-search-quality' or extra == 'group-10-edx-search-test'" },
     { name = "edx-ccx-keys" },
     { name = "edx-django-utils" },
     { name = "edx-opaque-keys" },
@@ -1467,7 +1467,7 @@ name = "pynacl"
 version = "1.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "cffi", marker = "platform_python_implementation != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d9/9a/4019b524b03a13438637b11538c82781a5eda427394380381af8f04f467a/pynacl-1.6.2.tar.gz", hash = "sha256:018494d6d696ae03c7e656e5e74cdfd8ea1326962cc401bcf018f1ed8436811c", size = 3511692, upload-time = "2026-01-01T17:48:10.851Z" }
 wheels = [
@@ -1514,7 +1514,7 @@ name = "pytest"
 version = "9.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -1722,7 +1722,7 @@ dependencies = [
     { name = "pyproject-api" },
     { name = "python-discovery" },
     { name = "tomli-w" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6f/88/b0fff358c90fc49e0e619604d17b1edd26ab931853ed73a559f3b5bdf0c8/tox-4.64.1.tar.gz", hash = "sha256:d10dd88c32e9f15f0ec831f9ebacb9b253f671fd1287d49bead2852fc6225271", size = 314417, upload-time = "2026-09-24T01:25:03.947Z" }
@@ -1803,7 +1803,7 @@ name = "tzlocal"
 version = "5.4.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "tzdata", marker = "sys_platform == 'win32' or (extra == 'group-10-edx-search-dev' and extra == 'group-10-edx-search-django42') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-quality') or (extra == 'group-10-edx-search-django42' and extra == 'group-10-edx-search-test')" },
+    { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/81/5b/879b2f932adfa7a053c360d50bc896c977fa6426109185f7c12ebdd0cb9d/tzlocal-5.4.4.tar.gz", hash = "sha256:8dbb8660838688a7b6ba4fed31d18dedf842afb4d47ca050d6d891c2c15f3be4", size = 31170, upload-time = "2026-06-29T08:03:40.026Z" }
 wheels = [
@@ -1812,11 +1812,11 @@ wheels = [
 
 [[package]]
 name = "urllib3"
-version = "1.26.20"
+version = "2.8.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e4/e8/6ff5e6bc22095cfc59b6ea711b687e2b7ed4bdb373f7eeec370a97d7392f/urllib3-1.26.20.tar.gz", hash = "sha256:40c2dc0c681e47eb8f90e7e27bf6ff7df2e677421fd46756da1161c39ca70d32", size = 307380, upload-time = "2024-08-29T15:43:11.37Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz", hash = "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63", size = 458972, upload-time = "2026-09-15T19:29:36.253Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/33/cf/8435d5a7159e2a9c83a95896ed596f68cf798005fe107cc655b5c5c14704/urllib3-1.26.20-py2.py3-none-any.whl", hash = "sha256:0ed14ccfbf1c30a9072c7ca157e4319b70d65f623e91e7b32fadb2853431016e", size = 144225, upload-time = "2024-08-29T15:43:08.921Z" },
+    { url = "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl", hash = "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3", size = 135717, upload-time = "2026-09-15T19:29:34.577Z" },
 ]
 
 [[package]]
